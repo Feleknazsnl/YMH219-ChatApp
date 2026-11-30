@@ -17,8 +17,6 @@ YMH219 Nesne Tabanlı Programlama — C# Windows Forms, TCP/IP ve asenkron soket
 2. **İstemci Bağlantısı:** İstemcinin `127.0.0.1:5000` adresine bağlanması ve sohbete katıldığının loglanması.
 3. **Mesajlaşma:** Kullanıcı adı ve `[HH:mm:ss]` zaman damgasıyla mesaj gönderimi ve alımı.
 4. **Bağlantı Kesme:** Oturumun sonlandırılması, arayüz kontrollerinin güncellenmesi ve sistem loguna kaydedilmesi.
-### 1. İstemci Bağlantısı
 ![İstemci Bağlantısı](1.png)
 
-### 2. Mesajlaşma
 ![Mesajlaşma](2.png)
