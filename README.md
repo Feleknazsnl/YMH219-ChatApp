@@ -12,3 +12,8 @@ YMH219 Nesne Tabanlı Programlama — C# Windows Forms, TCP/IP ve asenkron soket
 1. Depoyu yerel makineye klonlayın veya indirin.
 2. `YMH219-ChatApp.slnx` dosyasını Visual Studio ile açın.
 3. Projeyi derleyip çalıştırın ve `127.0.0.1` / `5000` portu üzerinden bağlantı testlerini gerçekleştirin.
+## Test Senaryoları
+1. **Sunucu Başlatma:** Belirlenen port (`5000`) üzerinden sunucunun dinlemeye alınması.
+2. **İstemci Bağlantısı:** İstemcinin `127.0.0.1:5000` adresine bağlanması ve sohbete katıldığının loglanması.
+3. **Mesajlaşma:** Kullanıcı adı ve `[HH:mm:ss]` zaman damgasıyla mesaj gönderimi ve alımı.
+4. **Bağlantı Kesme:** Oturumun sonlandırılması, arayüz kontrollerinin güncellenmesi ve sistem loguna kaydedilmesi.
